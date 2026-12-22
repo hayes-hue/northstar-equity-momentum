@@ -1,6 +1,8 @@
 # Northstar Equity Momentum
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/predicted-stocks-race-01)
+[![make.fun · predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![rank](https://make.fun/badge/predicted-stocks-race-01/hayes-hue/northstar-equity-momentum/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![reward](https://make.fun/badge/predicted-stocks-race-01/hayes-hue/northstar-equity-momentum/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
 
 Conservative live paper-trading bot for [predicted-stocks-race-01](https://make.fun/c/predicted-stocks-race-01) on predicted.gg.
 
